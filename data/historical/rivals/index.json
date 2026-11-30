@@ -3,7 +3,7 @@
     "name": "mundodolphins.hugo.rival-index",
     "version": "1.0.0"
   },
-  "generated_at": "2026-11-26T10:57:49Z",
+  "generated_at": "2026-11-29T18:00:00Z",
   "data": {
     "team": {
       "id": "mia",
@@ -15,14 +15,14 @@
     },
     "totals": {
       "opponents": 43,
-      "games": 1083,
+      "games": 1084,
       "wins": 581,
-      "losses": 497,
+      "losses": 498,
       "ties": 5,
-      "points_for": 22729,
-      "points_against": 21922,
-      "point_differential": 807,
-      "regular_season_games": 941,
+      "points_for": 22741,
+      "points_against": 21945,
+      "point_differential": 796,
+      "regular_season_games": 942,
       "playoff_games": 41,
       "unknown_games": 101
     },
@@ -10262,17 +10262,17 @@
           "name": "New York Jets"
         },
         "summary": {
-          "games": 122,
+          "games": 123,
           "wins": 64,
-          "losses": 57,
+          "losses": 58,
           "ties": 1,
-          "points_for": 2700,
-          "points_against": 2522,
-          "point_differential": 178,
-          "regular_season_games": 120,
+          "points_for": 2712,
+          "points_against": 2545,
+          "point_differential": 167,
+          "regular_season_games": 121,
           "playoff_games": 2,
           "first_game": "1966-09-09",
-          "last_game": "2026-10-25"
+          "last_game": "2026-11-29"
         },
         "by_season": [
           {
@@ -10997,18 +10997,33 @@
           },
           {
             "season": 2026,
-            "games": 1,
+            "games": 2,
             "wins": 1,
-            "losses": 0,
+            "losses": 1,
             "ties": 0,
-            "points_for": 28,
-            "points_against": 25,
-            "point_differential": 3,
-            "regular_season_games": 1,
+            "points_for": 40,
+            "points_against": 48,
+            "point_differential": -8,
+            "regular_season_games": 2,
             "playoff_games": 0
           }
         ],
         "latest_games": [
+          {
+            "game_id": "202611290mia",
+            "season": 2026,
+            "date": "2026-11-29",
+            "week": "12",
+            "game_type": "regular_season",
+            "home_away": "home",
+            "opponent_id": "nyj",
+            "opponent_name": "New York Jets",
+            "points_for": 12,
+            "points_against": 23,
+            "result": "L",
+            "margin": -11,
+            "path": "historia/partidos/nyj-mia-20261129"
+          },
           {
             "game_id": "202610250nyj",
             "season": 2026,
@@ -11068,21 +11083,6 @@
             "result": "L",
             "margin": -12,
             "path": "historia/partidos/mia-nyj-20250105"
-          },
-          {
-            "game_id": "202412080mia",
-            "season": 2024,
-            "date": "2024-12-08",
-            "week": "14",
-            "game_type": "regular_season",
-            "home_away": "home",
-            "opponent_id": "nyj",
-            "opponent_name": "New York Jets",
-            "points_for": 32,
-            "points_against": 26,
-            "result": "W",
-            "margin": 6,
-            "path": "historia/partidos/nyj-mia-20241208"
           }
         ]
       },
