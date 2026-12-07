@@ -3,7 +3,7 @@
     "name": "mundodolphins.hugo.rival-index",
     "version": "1.0.0"
   },
-  "generated_at": "2026-11-29T18:00:00Z",
+  "generated_at": "2026-12-06T21:05:00Z",
   "data": {
     "team": {
       "id": "mia",
@@ -15,14 +15,14 @@
     },
     "totals": {
       "opponents": 43,
-      "games": 1084,
+      "games": 1085,
       "wins": 581,
-      "losses": 498,
+      "losses": 499,
       "ties": 5,
-      "points_for": 22741,
-      "points_against": 21945,
-      "point_differential": 796,
-      "regular_season_games": 942,
+      "points_for": 22751,
+      "points_against": 21986,
+      "point_differential": 765,
+      "regular_season_games": 943,
       "playoff_games": 41,
       "unknown_games": 101
     },
@@ -3721,17 +3721,17 @@
           "name": "Denver Broncos"
         },
         "summary": {
-          "games": 21,
+          "games": 22,
           "wins": 13,
-          "losses": 7,
+          "losses": 8,
           "ties": 1,
-          "points_for": 524,
-          "points_against": 404,
-          "point_differential": 120,
-          "regular_season_games": 20,
+          "points_for": 534,
+          "points_against": 445,
+          "point_differential": 89,
+          "regular_season_games": 21,
           "playoff_games": 1,
           "first_game": "1966-10-16",
-          "last_game": "2023-09-24"
+          "last_game": "2026-12-06"
         },
         "by_season": [
           {
@@ -3961,9 +3961,36 @@
             "point_differential": 50,
             "regular_season_games": 1,
             "playoff_games": 0
+          },
+          {
+            "season": 2026,
+            "games": 1,
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "points_for": 10,
+            "points_against": 41,
+            "point_differential": -31,
+            "regular_season_games": 1,
+            "playoff_games": 0
           }
         ],
         "latest_games": [
+          {
+            "game_id": "202612060den",
+            "season": 2026,
+            "date": "2026-12-06",
+            "week": "13",
+            "game_type": "regular_season",
+            "home_away": "away",
+            "opponent_id": "den",
+            "opponent_name": "Denver Broncos",
+            "points_for": 10,
+            "points_against": 41,
+            "result": "L",
+            "margin": -31,
+            "path": "historia/partidos/mia-den-20261206"
+          },
           {
             "game_id": "202309240mia",
             "season": 2023,
@@ -4023,21 +4050,6 @@
             "result": "L",
             "margin": -3,
             "path": "historia/partidos/mia-den-20141123"
-          },
-          {
-            "game_id": "201110230mia",
-            "season": 2011,
-            "date": "2011-10-23",
-            "week": "7",
-            "game_type": "regular_season",
-            "home_away": "home",
-            "opponent_id": "den",
-            "opponent_name": "Denver Broncos",
-            "points_for": 15,
-            "points_against": 18,
-            "result": "L",
-            "margin": -3,
-            "path": "historia/partidos/den-mia-20111023"
           }
         ]
       },
