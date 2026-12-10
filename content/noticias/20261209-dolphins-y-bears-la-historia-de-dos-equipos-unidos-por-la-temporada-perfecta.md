@@ -114,7 +114,7 @@ Pese a su actuación histórica, los Dolphins supieron contener a Chicago en sus
 
 Cuatro años después de aquel partido en Soldier Field, Miami y Chicago vuelven a encontrarse este domingo en el Hard Rock Stadium.
 
-Los Bears, dirigidos por Ben Johnson, llegan a la decimocuarta jornada con un balance de diez victorias y dos derrotas, liderando una competida NFC North en la que Detroit Lions y Minnesota Vikings también están haciendo una buena temporada. Chicago viene de ganar 27-9 a Jacksonville Jaguars y encadena cuatro victorias consecutivas.
+Los Bears, dirigidos por Ben Johnson, llegan a la decimocuarta jornada con un balance de diez victorias y dos derrotas, liderando una competida NFC North en la que Detroit Lions y Minnesota Vikings también están haciendo una buena temporada. El 27–9 ante Jacksonville fue la séptima victoria seguida de Chicago, su mejor racha desde que abrió 2006 con un 7–0. Aquel año, Miami llegó a Soldier Field con un 1–6 y cortó la racha con un 31–13. Esta vez, los Bears llegan con un balance de 10–2.
 
 La situación de los Dolphins de Jeff Hafley es muy diferente. Miami llega con una victoria y once derrotas, después de perder 41-10 contra Denver Broncos el pasado domingo. Los Dolphins son últimos de la NFL en puntos anotados por partido, con una media de 14,9, mientras que los Bears son sextos con 27,3.
 
