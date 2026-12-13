@@ -3,7 +3,7 @@
     "name": "mundodolphins.hugo.rival-index",
     "version": "1.0.0"
   },
-  "generated_at": "2026-12-06T21:05:00Z",
+  "generated_at": "2026-12-13T18:00:00Z",
   "data": {
     "team": {
       "id": "mia",
@@ -15,14 +15,14 @@
     },
     "totals": {
       "opponents": 43,
-      "games": 1085,
+      "games": 1086,
       "wins": 581,
-      "losses": 499,
+      "losses": 500,
       "ties": 5,
-      "points_for": 22751,
-      "points_against": 21986,
-      "point_differential": 765,
-      "regular_season_games": 943,
+      "points_for": 22774,
+      "points_against": 22015,
+      "point_differential": 759,
+      "regular_season_games": 944,
       "playoff_games": 41,
       "unknown_games": 101
     },
@@ -2246,18 +2246,18 @@
           "name": "Chicago Bears"
         },
         "summary": {
-          "games": 19,
+          "games": 20,
           "wins": 11,
-          "losses": 7,
+          "losses": 8,
           "ties": 1,
-          "points_for": 465,
-          "points_against": 388,
-          "point_differential": 77,
-          "regular_season_games": 14,
+          "points_for": 488,
+          "points_against": 417,
+          "point_differential": 71,
+          "regular_season_games": 15,
           "playoff_games": 0,
           "unknown_games": 5,
           "first_game": "1971-11-29",
-          "last_game": "2025-08-10"
+          "last_game": "2026-12-13"
         },
         "by_season": [
           {
@@ -2480,9 +2480,36 @@
             "regular_season_games": 0,
             "playoff_games": 0,
             "unknown_games": 1
+          },
+          {
+            "season": 2026,
+            "games": 1,
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "points_for": 23,
+            "points_against": 29,
+            "point_differential": -6,
+            "regular_season_games": 1,
+            "playoff_games": 0
           }
         ],
         "latest_games": [
+          {
+            "game_id": "202612130mia",
+            "season": 2026,
+            "date": "2026-12-13",
+            "week": "14",
+            "game_type": "regular_season",
+            "home_away": "home",
+            "opponent_id": "chi",
+            "opponent_name": "Chicago Bears",
+            "points_for": 23,
+            "points_against": 29,
+            "result": "L",
+            "margin": -6,
+            "path": "historia/partidos/chi-mia-20261213"
+          },
           {
             "game_id": "202508100chi",
             "season": 2025,
@@ -2542,21 +2569,6 @@
             "result": "W",
             "margin": 3,
             "path": "historia/partidos/chi-mia-20181014"
-          },
-          {
-            "game_id": "201508130chi",
-            "season": 2015,
-            "date": "2015-08-13",
-            "week": "Preseason 1",
-            "game_type": "unknown",
-            "home_away": "away",
-            "opponent_id": "chi",
-            "opponent_name": "Chicago Bears",
-            "points_for": 10,
-            "points_against": 27,
-            "result": "L",
-            "margin": -17,
-            "path": "historia/partidos/mia-chi-20150813"
           }
         ]
       },
