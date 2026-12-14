@@ -5,6 +5,12 @@
   "type": "object",
   "required": ["sections"],
   "properties": {
+    "year": {
+      "type": "integer"
+    },
+    "title": {
+      "type": "string"
+    },
     "sections": {
       "type": "object",
       "additionalProperties": {
@@ -22,6 +28,35 @@
           }
         ]
       }
+    },
+    "article": {
+      "type": "object",
+      "description": "Artículo histórico de la temporada. Solo se incluye cuando existe una página en /historia/articulos/{year}.",
+      "required": ["title", "url"],
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "videos": {
+      "type": "object",
+      "description": "Recopilación de vídeos de la temporada.",
+      "required": ["count", "url"],
+      "properties": {
+        "count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "url": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
     }
   },
   "additionalProperties": true

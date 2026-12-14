@@ -1,0 +1,37 @@
+{{/*
+  Layout: layouts/api/api-historical-season.json
+
+  Renderiza /api/historical/seasons/{year}.json.
+
+  Recibe del content adapter (content/api/historical/_content.gotmpl) un payload
+  base con: year, title y sections.
+
+  Aquí se enriquece el payload con los datos que la página de temporada
+  (layouts/historia/season.html) también muestra, pero que no pueden resolverse
+  durante la fase de content adapters (site.GetPage requiere el sitio
+  completamente inicializado):
+
+    - article: artículo histórico de la temporada (/historia/articulos/{year}),
+      solo cuando la página existe.
+    - videos:  recopilación de vídeos de la temporada
+      (/historia/{year}/videos/) con su recuento, usando el mismo partial
+      que la página web.
+*/}}
+{{- $payload := .Params.payload -}}
+{{- $yrStr := printf "%d" $payload.year -}}
+
+{{- $articulo := site.GetPage (printf "/historia/articulos/%s" $yrStr) -}}
+{{- if $articulo -}}
+  {{- $payload = merge $payload (dict "article" (dict
+    "title" $articulo.Title
+    "url"   (relURL $articulo.RelPermalink)
+  )) -}}
+{{- end -}}
+
+{{- $seasonVideos := partial "historia/season-videos-data.html" (dict "year" $yrStr) -}}
+{{- $payload = merge $payload (dict "videos" (dict
+  "count" (len $seasonVideos)
+  "url"   (relURL (printf "/historia/%s/videos/" $yrStr))
+)) -}}
+
+{{- $payload | jsonify (dict "indent" "  ") -}}

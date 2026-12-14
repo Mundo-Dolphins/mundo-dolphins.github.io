@@ -58,7 +58,7 @@
   {{- $adapter.AddPage (dict
     "path"    (printf "season-%d" $yr)
     "title"   (printf "API Season %d" $yr)
-    "layout"  "api-endpoint"
+    "layout"  "api-historical-season"
     "url"     (printf "/api/historical/seasons/%d.json" $yr)
     "outputs" (slice "json")
     "params"  (dict "payload" (dict
