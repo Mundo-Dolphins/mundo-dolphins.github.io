@@ -3,7 +3,7 @@
     "name": "mundodolphins.hugo.rival-index",
     "version": "1.0.0"
   },
-  "generated_at": "2026-12-14T12:39:40Z",
+  "generated_at": "2026-12-20T18:00:00Z",
   "data": {
     "team": {
       "id": "mia",
@@ -15,14 +15,14 @@
     },
     "totals": {
       "opponents": 43,
-      "games": 1086,
+      "games": 1087,
       "wins": 581,
-      "losses": 500,
+      "losses": 501,
       "ties": 5,
-      "points_for": 22774,
-      "points_against": 22015,
-      "point_differential": 759,
-      "regular_season_games": 944,
+      "points_for": 22781,
+      "points_against": 22043,
+      "point_differential": 738,
+      "regular_season_games": 945,
       "playoff_games": 41,
       "unknown_games": 101
     },
@@ -4351,17 +4351,17 @@
           "name": "Green Bay Packers"
         },
         "summary": {
-          "games": 17,
+          "games": 18,
           "wins": 10,
-          "losses": 7,
+          "losses": 8,
           "ties": 0,
-          "points_for": 382,
-          "points_against": 343,
-          "point_differential": 39,
-          "regular_season_games": 17,
+          "points_for": 389,
+          "points_against": 371,
+          "point_differential": 18,
+          "regular_season_games": 18,
           "playoff_games": 0,
           "first_game": "1971-12-19",
-          "last_game": "2024-11-28"
+          "last_game": "2026-12-20"
         },
         "by_season": [
           {
@@ -4567,9 +4567,36 @@
             "point_differential": -13,
             "regular_season_games": 1,
             "playoff_games": 0
+          },
+          {
+            "season": 2026,
+            "games": 1,
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "points_for": 7,
+            "points_against": 28,
+            "point_differential": -21,
+            "regular_season_games": 1,
+            "playoff_games": 0
           }
         ],
         "latest_games": [
+          {
+            "game_id": "202612200gnb",
+            "season": 2026,
+            "date": "2026-12-20",
+            "week": "15",
+            "game_type": "regular_season",
+            "home_away": "away",
+            "opponent_id": "gnb",
+            "opponent_name": "Green Bay Packers",
+            "points_for": 7,
+            "points_against": 28,
+            "result": "L",
+            "margin": -21,
+            "path": "historia/partidos/mia-gnb-20261220"
+          },
           {
             "game_id": "202411280gnb",
             "season": 2024,
@@ -4629,21 +4656,6 @@
             "result": "L",
             "margin": -3,
             "path": "historia/partidos/gnb-mia-20141012"
-          },
-          {
-            "game_id": "201010170gnb",
-            "season": 2010,
-            "date": "2010-10-17",
-            "week": "6",
-            "game_type": "regular_season",
-            "home_away": "away",
-            "opponent_id": "gnb",
-            "opponent_name": "Green Bay Packers",
-            "points_for": 23,
-            "points_against": 20,
-            "result": "W",
-            "margin": 3,
-            "path": "historia/partidos/mia-gnb-20101017"
           }
         ]
       },
