@@ -3,7 +3,7 @@
     "name": "mundodolphins.hugo.rival-index",
     "version": "1.0.0"
   },
-  "generated_at": "2026-12-20T18:00:00Z",
+  "generated_at": "2026-12-27T18:00:00Z",
   "data": {
     "team": {
       "id": "mia",
@@ -15,14 +15,14 @@
     },
     "totals": {
       "opponents": 43,
-      "games": 1087,
+      "games": 1088,
       "wins": 581,
-      "losses": 501,
+      "losses": 502,
       "ties": 5,
-      "points_for": 22781,
-      "points_against": 22043,
-      "point_differential": 738,
-      "regular_season_games": 945,
+      "points_for": 22801,
+      "points_against": 22065,
+      "point_differential": 736,
+      "regular_season_games": 946,
       "playoff_games": 41,
       "unknown_games": 101
     },
@@ -7373,17 +7373,17 @@
           "name": "Los Angeles Chargers"
         },
         "summary": {
-          "games": 38,
+          "games": 39,
           "wins": 20,
-          "losses": 18,
+          "losses": 19,
           "ties": 0,
-          "points_for": 889,
-          "points_against": 858,
-          "point_differential": 31,
-          "regular_season_games": 34,
+          "points_for": 909,
+          "points_against": 880,
+          "point_differential": 29,
+          "regular_season_games": 35,
           "playoff_games": 4,
           "first_game": "1966-10-02",
-          "last_game": "2025-10-12"
+          "last_game": "2026-12-27"
         },
         "by_season": [
           {
@@ -7829,9 +7829,36 @@
             "point_differential": -2,
             "regular_season_games": 1,
             "playoff_games": 0
+          },
+          {
+            "season": 2026,
+            "games": 1,
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "points_for": 20,
+            "points_against": 22,
+            "point_differential": -2,
+            "regular_season_games": 1,
+            "playoff_games": 0
           }
         ],
         "latest_games": [
+          {
+            "game_id": "202612270mia",
+            "season": 2026,
+            "date": "2026-12-27",
+            "week": "16",
+            "game_type": "regular_season",
+            "home_away": "home",
+            "opponent_id": "sdg",
+            "opponent_name": "Los Angeles Chargers",
+            "points_for": 20,
+            "points_against": 22,
+            "result": "L",
+            "margin": -2,
+            "path": "historia/partidos/sdg-mia-20261227"
+          },
           {
             "game_id": "202510120mia",
             "season": 2025,
@@ -7891,21 +7918,6 @@
             "result": "W",
             "margin": 8,
             "path": "historia/partidos/sdg-mia-20201115"
-          },
-          {
-            "game_id": "201909290mia",
-            "season": 2019,
-            "date": "2019-09-29",
-            "week": "4",
-            "game_type": "regular_season",
-            "home_away": "home",
-            "opponent_id": "sdg",
-            "opponent_name": "Los Angeles Chargers",
-            "points_for": 10,
-            "points_against": 30,
-            "result": "L",
-            "margin": -20,
-            "path": "historia/partidos/sdg-mia-20190929"
           }
         ]
       },
