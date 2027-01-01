@@ -2,4 +2,4 @@ module github.com/Mundo-Dolphins/mundo-dolphins.github.io/tree/main/scripts/vide
 
 go 1.27.3
 
-require golang.org/x/text v0.35.0
+require golang.org/x/text v0.39.0
